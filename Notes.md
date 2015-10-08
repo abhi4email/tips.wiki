@@ -1,0 +1,1 @@
+Welcome to quick note for rapid development 
